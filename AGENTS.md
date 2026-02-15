@@ -1,0 +1,2 @@
+- Install elan `curl https://elan.lean-lang.org/elan-init.sh -sSf | sh`
+- Always run lean to confirm any proofs actually pass
